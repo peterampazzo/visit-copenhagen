@@ -802,6 +802,43 @@ sections:
             tips:
               - "Wait for the official blue signs before walking on the ice."
               - "Bring a thermos. The best part is standing around pretending you are Danish."
+          wienerbrod:
+            name: Why Danes call a Danish "Vienna bread"
+            note: In English it is a Danish, in Denmark it is wienerbrød (Vienna bread), and in Vienna the Danish version is called a Kopenhagener.
+            kicker: Wienerbrød · Kopenhagener · Spandauer
+            story: >-
+              The usual story starts with an 1850 bakers' strike in Copenhagen.
+              Bakery owners brought in bakers from Austria, who folded butter into
+              laminated dough in their own style. Danish bakers later added more
+              butter and egg and called the result wienerbrød, after the Austrians
+              who taught them the technique. When that richer version travelled
+              back to Austria, Vienna named it a Kopenhagener. Later still, a
+              Danish baker brought the pastry to the United States, claiming he
+              even made it for President Woodrow Wilson's wedding, and Americans
+              called it a Danish. Everyone named it after whoever handed it to
+              them. Even Denmark's classic jam-or-custard square, the spandauer, is
+              probably named after Spandau in Berlin, though Danes also nickname it
+              bagerens dårlige øje, the baker's bad eye.
+          backStaircases:
+            name: Why Copenhagen apartments have two staircases
+            note: "Many older flats have two entrances: a wide staircase facing the street and a steep, narrow back staircase leading down to the courtyard."
+            kicker: Bagtrappe · fire safety · courtyards
+            story: >-
+              Across Europe, separate service stairs started as a way to keep
+              domestic staff out of sight: coal, firewood, milk and groceries went
+              up the steep back staircase, and rubbish went down. After
+              Copenhagen's great fires of 1728 and 1795, the city began encouraging
+              a second staircase for fire safety. If one wooden stairwell caught
+              fire, residents had another way out. Two staircases became a legal
+              requirement in 1856, and from 1889 every flat had to connect directly
+              to both. Because the city grew rapidly in those decades, entire
+              working-class neighbourhoods in Copenhagen and Frederiksberg were
+              built with this layout. The back stairs also opened onto the
+              courtyard, once filled with outdoor toilets, workshops and coal
+              sheds, and since the 1960s turned into shared gardens. From 1929, a
+              single fire-resistant staircase and rescue balconies became allowed
+              instead, so newer blocks stopped building them, though lower-floor
+              residents still use the back stairs to reach their bikes.
   food:
     emoji: 😋
     title: What to eat
